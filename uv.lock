@@ -1,0 +1,35 @@
+version = 1
+revision = 5
+requires-python = ">=3.14"
+
+[[package]]
+name = "mvtomv"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "space-tracer" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "space-tracer", specifier = "==4.13.0" }]
+
+[[package]]
+name = "space-tracer"
+version = "4.13.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "svgwrite" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9f/ac/0ffe33de876a4d403b84c6bc5679362eedd0a3b45196fa01a87139306376/space_tracer-4.13.0.tar.gz", hash = "sha256:ff1ddc6f3b61f19c623b16783bdf638a380a9e3fc36645997b7b7e26ad3e2918", size = 84653, upload-time = "2026-01-25T23:37:17.545Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0a/94/fe7c88a29a9fd392db3341b300e9f2f313a6c9b566def9040d6c32782f11/space_tracer-4.13.0-py3-none-any.whl", hash = "sha256:56f59ab64baeb93e7a9142d074ba7b0e5de0699241ee907cb190ab2a46ba60fa", size = 47131, upload-time = "2026-01-25T23:37:16.328Z" },
+]
+
+[[package]]
+name = "svgwrite"
+version = "1.4.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/c1/263d4e93b543390d86d8eb4fc23d9ce8a8d6efd146f9427364109004fa9b/svgwrite-1.4.3.zip", hash = "sha256:a8fbdfd4443302a6619a7f76bc937fc683daf2628d9b737c891ec08b8ce524c3", size = 189516, upload-time = "2022-07-14T14:05:26.107Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/84/15/640e399579024a6875918839454025bb1d5f850bb70d96a11eabb644d11c/svgwrite-1.4.3-py3-none-any.whl", hash = "sha256:bb6b2b5450f1edbfa597d924f9ac2dd099e625562e492021d7dd614f65f8a22d", size = 67122, upload-time = "2022-07-14T14:05:24.459Z" },
+]
