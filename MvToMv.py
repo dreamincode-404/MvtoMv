@@ -3,6 +3,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog
 from tkinter import messagebox
+from notifypy import Notify
 
 #user input for source dir and destination directory
 #user_src = input(r" ")
@@ -20,10 +21,6 @@ try:
     user_dir = filedialog.askdirectory(
         title="Locate new home UwU"
     )
-    # lazy to implement progress bar so deal with it
-    #tk.messagebox.Message(
-    #    message="Moving your stuff now... CHOP CHOP"
-    #)
 
     # file movement paths
     src, dest = Path(user_src), Path(user_dir)
@@ -31,6 +28,12 @@ try:
     for item in src.rglob('*'):
         if item.is_file():
             shutil.copy2(item, dest / item.name)
+
+    # notify user over toast when done
+    notification = Notify()
+    notification.title = "Please stand by, engine busy..."
+    notification.message = "Moving your stuff now... CHOP CHOP"
+    notification.send()
 
 except WindowsError:
     tk.messagebox.showerror(
